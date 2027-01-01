@@ -1,0 +1,7 @@
+{
+  "name": "TepokBulu.Editor",
+  "rootNamespace": "TepokBulu.EditorTools",
+  "references": ["TepokBulu.Core", "TepokBulu.Runtime", "Unity.RenderPipelines.Universal.Runtime", "Unity.RenderPipelines.Core.Runtime"],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": true
+}

@@ -1,0 +1,7 @@
+{
+  "name": "TepokBulu.Core",
+  "rootNamespace": "TepokBulu.Core",
+  "references": [],
+  "autoReferenced": true,
+  "noEngineReferences": true
+}

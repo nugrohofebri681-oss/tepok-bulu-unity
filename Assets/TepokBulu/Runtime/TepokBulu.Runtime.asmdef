@@ -1,0 +1,6 @@
+{
+  "name": "TepokBulu.Runtime",
+  "rootNamespace": "TepokBulu",
+  "references": ["TepokBulu.Core", "UnityEngine.UI", "Unity.RenderPipelines.Universal.Runtime", "Unity.RenderPipelines.Core.Runtime"],
+  "autoReferenced": true
+}
